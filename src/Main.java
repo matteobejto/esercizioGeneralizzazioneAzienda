@@ -77,7 +77,7 @@ public class Main {
                     String indirizzo4 = Utility.leggiString("Inserisci l' indirizzo: ");
                     float salario = Utility.leggiFloat("Inserisci il salario: ");
                     float commisioneSingola = Utility.leggiFloat("Inserisci la commisione singola: ");
-                    int numeroCommisioni = Utility.leggiIntero("Inserisci il numero di commisioni: ")
+                    int numeroCommisioni = Utility.leggiIntero("Inserisci il numero di commisioni: ");
                     Rappresentante d = new Rappresentante(matricola4, cognome4, cognome4, indirizzo4, salario, commisioneSingola, numeroCommisioni);
                     temp.assumi(d);
                     break;
@@ -96,7 +96,16 @@ public class Main {
         temp.stampaStipendiPerCategoria();
         return temp;
     }
-    public static Azienda scelta4(Azienda temp){
-        
+    public static Azienda scelta4(Azienda temp) {
+        String matricola = Utility.leggiString("Inserisci la matricola del dipendente da cercare: ");
+        Specializzato cerca = new Specializzato(matricola, "", "", "", 0, 0, 0);
+        int indx = temp.ricerca(cerca);
+        if (indx != -1) {
+            System.out.println("Dipendente trovato in posizione " + indx + ":");
+            System.out.println(temp.getDipendenti()[indx].toString());
+        } else {
+            System.out.println("Nessun dipendente trovato con matricola: " + matricola);
+        }
+        return temp;
     }
 }

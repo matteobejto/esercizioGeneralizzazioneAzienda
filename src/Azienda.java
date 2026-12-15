@@ -45,7 +45,7 @@ public class Azienda {
         else {
             boolean stato = false;
             for (int i = 0; i< this.contatore; ++i){
-                if (d.matricola.equalsIgnoreCase(dipendenti[i].matricola)){
+                if (d.getMatricola().equalsIgnoreCase(dipendenti[i].matricola)){
                     stato = true;
                 }
             }
@@ -91,28 +91,28 @@ public class Azienda {
         System.out.println("=======Dirigenti=======");
         for (int i = 0; i<this.contatore; ++i){
             if(dipendenti[i] instanceof Dirigente){
-                dipendenti[i].toString();
+                System.out.println(dipendenti[i].toString());
                 System.out.print("\n");
             }
         }
         System.out.println("=======Rappresentanti=======");
         for (int i = 0; i<this.contatore; ++i){
             if(dipendenti[i] instanceof Rappresentante){
-                dipendenti[i].toString();
+                System.out.println(dipendenti[i].toString());
                 System.out.print("\n");
             }
         }
         System.out.println("=======Operai=======");
         for (int i = 0; i<this.contatore; ++i){
             if(dipendenti[i] instanceof Operaio){
-                dipendenti[i].toString();
+                System.out.println(dipendenti[i].toString());
                 System.out.print("\n");
             }
         }
         System.out.println("=======Operai Specializzati=======");
         for (int i = 0; i<this.contatore; ++i){
             if(dipendenti[i] instanceof Specializzato){
-                dipendenti[i].toString();
+                System.out.println(dipendenti[i].toString());
                 System.out.print("\n");
             }
         }
