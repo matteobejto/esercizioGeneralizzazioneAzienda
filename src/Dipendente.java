@@ -24,7 +24,7 @@ abstract class Dipendente {
     public void setCognome(String cognome) {
         this.cognome = cognome;
     }
-
+    
 
     //prova
     public String getNome() {
@@ -43,4 +43,5 @@ abstract class Dipendente {
     public String toString(){
         return "Matricola: " +this.indirizzo + " " +"Nome: " +this.nome + " "+ "Cognome: " +this.cognome + " "+ "Indirizio: " +this.indirizzo;
     }
+    public abstract float guadagno();
 }
