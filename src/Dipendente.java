@@ -1,4 +1,4 @@
-public class Dipendente {
+abstract class Dipendente {
     protected String matricola;
     protected String cognome;
     protected String nome;
